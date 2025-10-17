@@ -1,0 +1,88 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  color: #000;
+  background: linear-gradient(135deg, #c9f0e8 0%, #c2d9ef 100%);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container {
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(6px);
+  padding: 40px;
+  border-radius: 20px;
+  max-width: 700px;
+  text-align: center;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+  font-size: 2rem;
+  letter-spacing: 2px;
+  font-weight: 700;
+  margin-top: 10px;
+}
+
+.tagline {
+  font-style: italic;
+  margin-top: 5px;
+  color: #333;
+}
+
+.services {
+  margin-top: 30px;
+}
+
+.services h2 {
+  font-size: 1.2rem;
+  letter-spacing: 2px;
+  font-weight: 600;
+  margin-bottom: 15px;
+}
+
+.services ul {
+  list-style: none;
+}
+
+.services li {
+  font-size: 1rem;
+  margin: 8px 0;
+  letter-spacing: 1px;
+}
+
+footer {
+  margin-top: 30px;
+}
+
+.contacts {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  font-weight: 600;
+}
+
+.location {
+  margin-top: 10px;
+  font-size: 0.9rem;
+}
+body {
+  background: linear-gradient(135deg, #c9f0e8 0%, #c2d9ef 100%), 
+              url('buildings.png') no-repeat center/cover;
+}
+.km logo{
+  width: 394px;
+}
+.img3{
+    width: 300px;
+}
+.big{
+    width: 10px;
+}
